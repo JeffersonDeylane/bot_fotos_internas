@@ -23,7 +23,8 @@
     "embed:text": "npm run build && node dist/src/main.js text",
     "test:inference": "npm run build && node --test dist/tests/integration/*.test.js",
     "test": "npm run build && node --test --test-concurrency=1 dist/tests/*.test.js",
-    "typecheck": "tsc -p tsconfig.json --noEmit"
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "whatsapp:reset": "node src/whatsapp/reset-session.mjs"
   },
   "devDependencies": {
     "@types/better-sqlite3": "9.6.0",
